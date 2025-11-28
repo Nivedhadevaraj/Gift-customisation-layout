@@ -1,0 +1,172 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>proceed to checkout page</title>
+    <link rel="stylesheet" href="css/proceedtocheckout.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <img src="images/logo.png" class="fade" width="100">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Catagories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact US</a>
+        <a href="about.html">About us</a>
+       <div class="icon">
+            <a href=" "><img src="images/facelogo.PNG" width="50px" height="50"></a>
+            <a href="like.html "><img src="images/hearticon.PNG" width="20" height="30"></a>
+            <a href="shopnow.html"><img src="images/cart icon.PNG" width="20" height="30"></a>
+            <a href=" "><img src="images/bel; icon.PNG" width="20" height="30"></a>
+        </div>
+    </section>
+    <button id="gift">Search <img src="images/search.PNG"></button>
+    <!--main page - Form to proceed checout-->
+    <section class="mainpage">
+        <div class="leftform">
+            <h1 class="head">Billing details</h1>
+            <div class="firstrow">
+                <label for="name">First Name*</label><br>
+                <input type="text" id="namef">
+                <label for="name">Last Name*</label><br>
+                <input type="text" id="namel">
+            </div>
+            <div class="form2">
+                <label for="nationality">Country*</label><br>
+                <input type="text" id="coun"><br>
+                <label for="adress">Street Address*</label><br>
+                <input type="text" id="address"><br>
+                <label for="city">City name</label><br>
+                <input type="text" id="city"><br>
+                <label for="state">State*</label><br>
+                <input type="text" id="state"><br>
+                <label for="pin">Zip code*</label><br>
+                <input type="number" id="code"><br>
+                <label for="number">Phone number*</label><br>
+                <input type="number" id="phone"><br>
+                <label for="mail">E-Mail</label><br>
+                <input type="mail" id="mainid"><br>
+            </div>
+        </div>
+        <div class="rform">
+            <div class="rnext">
+                <h1>Order summary</h1>
+                <hr>
+                <section class="items">
+                    <div class="left">
+                        <p>Items</p>
+                        <p>Sub Total</p>
+                        <p>Shipping</p>
+                        <p>Taxes</p>
+                        <p>Coupon discount</p>
+                    </div>
+                    <div class="right">
+                        <p>1</p>
+                        <p>Rs 1200.00</p>
+                        <p>00.00</p>
+                        <p>00.00</p>
+                        <p>Rs 200</p>
+                    </div>
+                </section>
+                <hr>
+                <div class="items">
+                    <p>Total</p>
+                    <p>Rs 1000</p>
+                </div>
+                <button onclick="window.location.href='proceed to pay.html '">Proceed to Pay</button>
+            </div>
+            <img src="images/feature1.png">
+        </div>
+    </section>
+    <script>
+        let fname=document.getElementById("namef");
+        fname.addEventListener("dblclick",() =>{
+            fname.value="Nivedha";
+        });
+        let lname=document.getElementById("namel");
+        lname.addEventListener("dblclick",() =>{
+            lname.value="Devaraj";
+        });
+        let country=document.getElementById("coun");
+        country.addEventListener("dblclick",() =>{
+            country.value="INDIA";
+        });
+        let addr=document.getElementById("address");
+        addr.addEventListener("dblclick",() =>{
+            addr.value="SSP North street";
+        });
+        let cit=document.getElementById("city");
+        cit.addEventListener("dblclick",() =>{
+            cit.value="VNR";
+        });
+        let stat=document.getElementById("state");
+        stat.addEventListener("dblclick",() =>{
+            stat.value="Odisha";
+        });
+        let zip=document.getElementById("code");
+        zip.addEventListener("dblclick",() =>{
+            zip.value=755008;
+        });
+         let phon=document.getElementById("phone");
+        phon.addEventListener("dblclick",() =>{
+            phon.value=755009658;
+        });
+ let mail=document.getElementById("mainid");
+        mail.addEventListener("dblclick",() =>{
+            mail.value="layout@gmaiol.com";
+        });
+    </script>
+    <!--last page-->
+    <section id="lastpages">
+        <section class="lastpage">
+            <div class="last">
+                <img src="images/logo.png" class="fade" width="150">
+            </div>
+            <div class="last">
+                <ul>
+                    <li>Customer service</li>
+                    <li>Account</li>
+                    <li>Check up</li>
+                    <li>FAQ</li>
+                    <li>Return</li>
+                </ul>
+            </div>
+            <div class="last">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blogs</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+            <div class="last">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>Terms And Condition</li>
+                    <li>Customer feedback</li>
+                </ul>
+            </div>
+            <div class="last">
+                <ul>
+                    <li>Mobile:123-456-7809</li>
+                    <li>Email:vibeygif@gmail.com</li>
+                    <li>Address:12 north city</li>
+                </ul>
+                <img src="images/lastpage.PNG">
+            </div>
+        </section>
+        <div class="footer">
+            <p>@ 2025 vibeygif | All Rights Reserved</p>
+        </div>
+    </section>
+
+</body>
+
+</html>

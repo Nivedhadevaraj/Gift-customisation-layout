@@ -1,0 +1,101 @@
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin-left:30px;
+}
+.icon{
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    margin-top:50px;
+}
+.navbar a{
+    text-decoration:none;
+    margin-top:50px;
+    font-size:20px;
+}
+#gift{
+    border:2px solid rgb(236, 196, 14);
+    border-radius:10px;
+    background-color: rgb(244, 244, 247);
+    width:300px;
+    height:50px;
+    margin-left:700px;
+    margin-top:30px;
+    font-size:20px;
+}
+#gift img{
+    margin-left:120px;
+}
+.fade {
+    animation: fadeInOut 3s infinite;
+  }
+
+  @keyframes fadeInOut {
+    0% { opacity: 0.5; }   
+    50% { opacity: 1; }    
+    100% { opacity: 0.5; } 
+  }
+@media(max-width:767px){
+    .navbar{
+        gap:20px;
+    }
+    .navbar a{
+        font-size:12px;
+    }
+    #gift{
+        margin-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navbar{
+        gap:30px;
+    }
+    #gift{
+        margin-left:400px;
+    }
+}
+.images{
+    display:flex;
+    flex-direction:row;
+    margin:50px;
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    padding-left:100px;
+        color:black;
+    padding:50px;
+    font-size:15px;
+    line-height:40px;
+}
+.footer{
+    text-align:center;
+}
+#lastpages{
+    background-color: rgb(240, 225, 16);
+    padding-bottom:20px;
+    font-size:20px;
+    margin-top:200px;
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:50px;
+        padding-left:50px;
+    }
+}
+@media(max-width:767px){
+    .lastpage{
+        display:flex;
+        flex-direction:column;
+        text-align:center;
+font-size:20px;
+gap:10px;
+    }
+    .last li{
+        list-style-type: none;
+    }
+}

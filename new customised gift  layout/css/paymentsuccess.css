@@ -1,0 +1,156 @@
+/*navbar*/
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin-left:30px;
+}
+.icon{
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    margin-top:50px;
+}
+.navbar a{
+    text-decoration:none;
+    margin-top:50px;
+    font-size:20px;
+}
+#gift{
+    border:2px solid rgb(236, 196, 14);
+    border-radius:10px;
+    background-color: rgb(244, 244, 247);
+    width:300px;
+    height:50px;
+    margin-left:700px;
+    margin-top:30px;
+    font-size:20px;
+}
+#gift img{
+    margin-left:120px;
+}
+.fade {
+    animation: fadeInOut 3s infinite;
+  }
+
+  @keyframes fadeInOut {
+    0% { opacity: 0.5; }   
+    50% { opacity: 1; }    
+    100% { opacity: 0.5; } 
+  }
+@media(max-width:767px){
+    .navbar{
+        gap:20px;
+    }
+    .navbar a{
+        font-size:12px;
+    }
+    #gift{
+        margin-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navbar{
+        gap:30px;
+    }
+    #gift{
+        margin-left:400px;
+    }
+}
+/*payment success page*/
+.box{
+    display:flex;
+    flex-direction:row;
+    gap:70px;
+    font-size:0.75rem;
+    background-color: rgb(226, 206, 24);
+    margin-top:30px;
+    padding-left:100px;
+}
+.box button{
+    margin-top:30px;
+    background-color: white;
+    color:black;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+}
+.boxx{
+        display:flex;
+        flex-direction:row;
+        gap:100px;
+        margin:30px;
+        margin-left:200px;
+        border:1px solid black;
+        width:900px;
+    }
+    .boxx p{
+        margin-top:50px;
+        font-size:20px;
+    }
+    .individual{
+        background-color: rgb(228, 197, 21);
+        display:flex;
+        flex-direction:row;
+        gap:400px;
+        padding-left:150px;
+        width:800px;
+        margin-left:180px;
+    }
+    .ind{
+       display:flex;
+        flex-direction:row;
+        gap:500px;
+        padding-left:150px;
+        width:800px;
+        margin-left:180px; 
+    }
+    .but button{
+        background-color:rgb(228, 197, 21);
+        border:none ;
+        border-radius:10px;
+        margin-left:800px;
+        margin-top:30px;
+        width:200px;
+        height:30px;
+color:black;
+font-sizE:20px;
+    }
+    /*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    padding-left:100px;
+        color:black;
+    padding:50px;
+    font-size:15px;
+    line-height:40px;
+    margin-top:50px;
+}
+.footer{
+    text-align:center;
+}
+#lastpages{
+    background-color: rgb(240, 225, 16);
+    padding-bottom:20px;
+    font-size:20px;
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:50px;
+        padding-left:50px;
+    }
+}
+@media(max-width:767px){
+    .lastpage{
+        display:flex;
+        flex-direction:column;
+        text-align:center;
+font-size:20px;
+gap:10px;
+    }
+    .last li{
+        list-style-type: none;
+    }
+}
